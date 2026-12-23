@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#efe5d1">
+  <meta name="description" content="A little scrapbook of memories, moments, and things worth remembering.">
+  <title>A Place for Our Memories | Scrapbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Caveat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- PASSWORD SCREEN -->
+  <div class="password-screen" id="passwordScreen">
+    <div class="password-card">
+      <div class="washi-tape top-center" aria-hidden="true"></div>
+      <div class="pressed-flowers" aria-hidden="true">
+        <span class="specimen-tag">A COLLECTION OF MEMORIES</span>
+        <div class="flower-badges">
+          <span class="flower-stamp">🌻</span>
+          <span class="flower-stamp">🌹</span>
+        </div>
+      </div>
+      <p class="eyebrow">ARCHIVE ACCESS</p>
+      <h1>Locked<br><em>memories.</em></h1>
+      <p>Enter the 6-digit passcode to open the pages inside.</p>
+      <form id="passwordForm">
+        <input id="passwordInput" type="password" placeholder="mm/dd/yy" maxlength="6" minlength="6" inputmode="numeric" pattern="[0-9]{6}" autocomplete="off" aria-label="Six-digit passcode" required>
+        <button type="submit" class="dark-button btn-animate">OPEN SCRAPBOOK →</button>
+      </form>
+      <p id="passwordError" role="alert" aria-live="polite">Incorrect passcode. Try again.</p>
+      <span class="handwritten">hint: Your Birthday or Our First Date</span>
+    </div>
+  </div>
+
+  <!-- SCRAPBOOK -->
+  <main class="book" id="book" aria-live="polite">
+    <!-- SCRAPBOOK BINDER RINGS & CORNER TAPE -->
+    <div class="binder-holes" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+    </div>
+
+    <div class="book-topline">
+      <span class="book-brand">A Place for Our Memories <span class="brand-tag">🌻 🌹</span></span>
+      <span class="page-counter" id="pageCounter">PAGE 01 / 06</span>
+    </div>
+
+    <!-- PAGE 1: INTRO -->
+    <section class="book-page intro-page active" data-page="0" id="introPage">
+      <div class="page-inner intro-inner">
+        <p class="section-label"><span>01</span> &nbsp; WALA NG INTRO-INTRO, I MISS U NA AGAD</p>
+        <div class="intro-layout">
+          <div class="intro-heading">
+            <h1>Couldn't hit delete,<br>so <em>I made this instead.</em></h1>
+            <div class="pressed-card" aria-hidden="true">
+              <div class="washi-tape mini"></div>
+              <span class="sway-slow">🌻</span>
+              <span class="sway-reverse">🌹</span>
+            </div>
+          </div>
+          <div class="intro-text note-paper">
+            <div class="washi-tape top-right"></div>
+            <p class="salutation">Hi, Lea!</p>
+            <p>I made this little corner of the internet para lang i-keep yung memories natin together. I was planning to delete our pictures and videos dito sa phone ko para mas mabilis akong maka-move on (hopefully), kaso naisip ko, sayang naman. Kaya naisipan ko na lang i-keep lahat dito virtually para somehow, these memories can stay forever. HAHAHA.</p>
+            <p>Hindi naman love letter 'to (medyo lang), more on appreciation lang for the almost four (4) months na pinagsamahan natin. Lahat ng saya, lungkot, tawanan, food trips, random moments, and everything in between na na-record through selfies and pictures sa phone ko ay nandito. Hehe. Except, of course, sa mga pictures mo na nasa phone mo. Hindi mo kasi sinesend sa akin yung iba eh. HAHAHA.</p>
+            <p>Yearner na kung yearner, cringe na kung cringe, pero last time ko na rin naman kasi gagawin 'to, kaya susulitin ko na. HAHAHA.</p>
+            <p>Sana magustuhan mo 'to and ma-enjoy mo. I hope that when you go through these pictures and videos, you'll get to smile and remember some of the moments we shared, too. You don't have to say anything about it, hindi ako nag e-expect ng answer mo dito. Pero if ayaw mo na makita yung laman nito, you can stop right here.</p>
+            <p>I just wanted to put everything somewhere instead of keeping it all to myself. This is my way of saying thank you, of appreciating what we had. I want to leave all the remaining love I have for you here, along with the memories that came with it. Not because I regret any of it, but because I think it's finally time to let those memories exist somewhere other than in my head and my heart.</p>
+            <p>Yung iba sa last page na HAHAHAHA. Enjoy!</p>
+            <p><strong>(New Update: December 21, 2026)</strong></p>
+            <p>Nag-re-reply ka na ulit sa akin. Ano'ng nakain mo? HAHAHAHA.</p>
+            <p>Hindi ko yun expect to be honest, Christmas gift mo na ba sa'kin to? HAHAHA.</p>
+            <span class="handwritten">— kept in the archive.</span>
+          </div>
+        </div>
+        <div class="page-bottom-action">
+          <button class="text-button btn-animate" id="closeArchive" type="button">CLOSE SCRAPBOOK</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 2: MEMORY LANE -->
+    <section class="book-page timeline-page" data-page="1" id="timelinePage">
+      <div class="page-inner">
+        <p class="section-label"><span>02</span> &nbsp; THE MEMORY LANE</p>
+        <header class="page-heading">
+          <p class="eyebrow">RANDOM PICTURES</p>
+          <h1>A few pages<br>from <em>the archive.</em></h1>
+          <p>Snapshots, random days, and moments pasted onto paper.</p>
+        </header>
+
+        <div class="timeline">
+          <article class="timeline-item stagger-item">
+            <div class="timeline-date">MEMORY 01 · MOA ADVENTURE</div>
+            <div class="timeline-card">
+              <div class="washi-tape top-center"></div>
+              <img src="images/memory-01.jpg" alt="First memory">
+              <div class="timeline-caption">
+                <h2>Salamat sa pagsama sa akin.</h2>
+                <p>Saya mag Pokemon 'no? HAHAHA.</p>
+                <span class="handwritten">A little adventure together</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item stagger-item">
+            <div class="timeline-date">MEMORY 02 · RAMEN MOMENTS</div>
+            <div class="timeline-card">
+              <div class="washi-tape top-center"></div>
+              <img src="images/memory-02.jpg" alt="A special moment">
+              <div class="timeline-caption">
+                <h2>Mainit na ramen sa malamig na panahon.</h2>
+                <p>Tapos may chismisan pa yan HAHAHA.</p>
+                <span class="handwritten">Ramen tastes better with you</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item stagger-item">
+            <div class="timeline-date">MEMORY 3 · FEEL NA FEEL ANG CHRISTMAS</div>
+            <div class="timeline-card">
+              <div class="washi-tape top-center"></div>
+              <img src="images/memory-03.jpg" alt="An unforgettable day">
+              <div class="timeline-caption">
+                <h2>LOWKEY YARN?</h2>
+                <p>Palibot era natin HAHAHA.</p>
+                <span class="handwritten">Christmas felt a little different with you</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item stagger-item">
+            <div class="timeline-date">MEMORY 4 · SIOWINGS MOMENTS</div>
+            <div class="timeline-card">
+              <div class="washi-tape top-center"></div>
+              <img src="images/memory-04.jpg" alt="A treasured memory">
+              <div class="timeline-caption">
+                <h2>LOWKEY YARN? V2</h2>
+                <p>Uuwing busog HAHAHA</p>
+                <span class="handwritten">Full plates and fuller memories</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 3: ALBUMS -->
+    <section class="book-page albums-page" data-page="2" id="albumsPage">
+      <div class="page-inner">
+        <p class="section-label"><span>03</span> &nbsp; PHOTO FOLDERS & ALBUMS</p>
+        <header class="page-heading">
+          <p class="eyebrow">SORTED COLLECTIONS</p>
+          <h1>Pick a folder,<br>open a <em>memory.</em></h1>
+          <p>Each folder holds a set of snapshots and notes. Tap one to flip through.</p>
+        </header>
+        <div class="album-grid">
+          <button class="album-card stagger-item btn-animate" data-album="august" type="button">
+            <div class="folder-tab">FOLDER 01</div>
+            <img src="images/august-cover.jpg" alt="August album cover">
+            <div class="album-info"><span>🌻 MONTH 01</span><h2>August</h2><p>This folder holds more of YOU</p><span class="album-open">OPEN FOLDER ↗</span></div>
+          </button>
+          <button class="album-card stagger-item btn-animate" data-album="september" type="button">
+            <div class="folder-tab">FOLDER 02</div>
+            <img src="images/september-cover.jpg" alt="September album cover">
+            <div class="album-info"><span>🌹 MONTH 02</span><h2>September</h2><p>Milktea and Taco Month</p><span class="album-open">OPEN FOLDER ↗</span></div>
+          </button>
+          <button class="album-card stagger-item btn-animate" data-album="october" type="button">
+            <div class="folder-tab">FOLDER 03</div>
+            <img src="images/october-cover.jpg" alt="October album cover">
+            <div class="album-info"><span>🌻 MONTH 03</span><h2>October</h2><p>A DAY AT MOA</p><span class="album-open">OPEN FOLDER ↗</span></div>
+          </button>
+          <button class="album-card stagger-item btn-animate" data-album="november" type="button">
+            <div class="folder-tab">FOLDER 04</div>
+            <img src="images/november-cover.jpg" alt="November album cover">
+            <div class="album-info"><span>🌹 MONTH 04</span><h2>November</h2><p>One More Page of Us</p><span class="album-open">OPEN FOLDER ↗</span></div>
+          </button>
+        </div>
+        <div class="album-detail" id="albumDetail" hidden>
+          <button class="text-button album-back btn-animate" id="albumBack" type="button">← BACK TO FOLDERS</button>
+          <p class="eyebrow" id="albumEyebrow">FOLDER CONTENTS</p>
+          <h2 id="albumTitle"></h2>
+          <p class="album-description" id="albumDescription"></p>
+          <div class="album-photo-grid" id="albumPhotoGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 4: PHOTO GALLERY -->
+    <section class="book-page gallery-page" data-page="3" id="galleryPage">
+      <div class="page-inner">
+        <p class="section-label"><span>04</span> &nbsp; LIST OF FAVORITES</p>
+        <header class="page-heading">
+          <h1>List of <em>favorites.</em></h1>
+          <p>Taped snapshots from the archive. Tap any polaroid to inspect it.</p>
+        </header>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <button class="photo-card stagger-item" data-caption="One of my favorite little moments." type="button">
+            <div class="washi-tape mini"></div>
+            <img src="images/polaroid-01.jpg" alt="Polaroid one"><span>Ganda nito~ 🌻</span><small>#01</small>
+          </button>
+          <button class="photo-card stagger-item" data-caption="A simple day, but a memorable snapshot." type="button">
+            <div class="washi-tape mini"></div>
+            <img src="images/polaroid-02.jpg" alt="Polaroid two"><span>Feeling duck yarn</span><small>#02</small>
+          </button>
+          <button class="photo-card stagger-item" data-caption="Some pictures just capture the vibe." type="button">
+            <div class="washi-tape mini"></div>
+            <img src="images/polaroid-03.jpg" alt="Polaroid three"><span>Model ng MOA 🌹</span><small>#03</small>
+          </button>
+          <button class="photo-card stagger-item" data-caption="A memory that deserves its own page." type="button">
+            <div class="washi-tape mini"></div>
+            <img src="images/polaroid-04.jpg" alt="Polaroid four"><span>Bago lumamon ng takoyaki</span><small>#04</small>
+          </button>
+          <button class="photo-card stagger-item" data-caption="The little things made the difference." type="button">
+            <div class="washi-tape mini"></div>
+            <img src="images/polaroid-05.jpg" alt="Polaroid five"><span>Pabili pong milktea </span><small>#05</small>
+          </button>
+          <button class="photo-card stagger-item" data-caption="Another little piece of the archive." type="button">
+            <div class="washi-tape mini"></div>
+            <img src="images/polaroid-06.jpg" alt="Polaroid six"><span>OTW sa Manila HAHA</span><small>#06</small>
+          </button>
+        </div>
+
+        <p class="handwritten gallery-footnote">and there are plenty more snapshots in the box...</p>
+
+        <div class="drive-card">
+          <div class="drive-icon">🗂️</div>
+          <div>
+            <p class="eyebrow">COLLECTION OF US</p>
+            <h2>Full photo folder on Drive.</h2>
+            <p>Basta lahat ng nasa phone ko nandito.</p>
+          </div>
+          <a href="https://drive.google.com/drive/folders/1WvOcQLCLmHof-ZorcPMB3t2vQXpmpmCW" target="_blank" rel="noopener noreferrer" class="dark-link btn-animate">OPEN DRIVE FOLDER ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 5: FAVORITE PICTURE (SHAKE TO DEVELOP POLAROID) -->
+    <section class="book-page favorite-page" data-page="4" id="favoritePage">
+      <div class="page-inner">
+        <p class="section-label"><span>05</span> &nbsp; INSTANT FILM / FAVORITE SHOT</p>
+        <header class="page-heading">
+          <p class="eyebrow">UNDEVELOPED POLAROID</p>
+          <h1>My favorite<br><em>picture in the book.</em></h1>
+          <p>Just like instant film, shake your device to develop and reveal this snapshot.</p>
+        </header>
+
+        <div class="shake-stage" id="shakeStage">
+          <div class="favorite-polaroid" id="favoritePolaroid">
+            <div class="washi-tape top-center"></div>
+            <div class="favorite-photo-frame">
+              <img src="images/favorite.jpg" alt="My favorite picture" id="favoriteImage">
+              <div class="shake-cover" id="shakeCover">
+                <div class="shake-phone-icon" id="shakeIcon">📱</div>
+                <p class="eyebrow">INSTANT FILM · ISO 400</p>
+                <h3>Shake to develop</h3>
+                <p class="shake-hint">Shake your phone or device to develop this polaroid 🌻🌹</p>
+                <div class="shake-meter">
+                  <div class="shake-meter-bar" id="shakeMeterBar"></div>
+                </div>
+              </div>
+            </div>
+            <div class="favorite-caption">
+              <span class="handwritten">favorite frame · 🌻 🌹</span>
+              <p>The best talaga 'to for me HAHAHA'.</p>
+            </div>
+          </div>
+
+          <div class="shake-controls">
+            <button class="text-button btn-animate" id="enableMotionBtn" type="button">ENABLE MOTION SENSOR</button>
+            <button class="dark-button btn-animate" id="manualShakeBtn" type="button">SHAKE / DEVELOP FILM</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 6: FINAL NOTE -->
+    <section class="book-page final-page" data-page="5" id="finalPage">
+      <div class="page-inner final-inner">
+        <div class="letter-wrap">
+          <div class="letter-paper">
+            <div class="washi-tape top-center"></div>
+            <div class="letter-decoration">🌻 🌹</div>
+            <p class="eyebrow">THE END · PAGE 06</p>
+            <h1>My LAST LAST LAST Message<br><em>(Promise..)</em></h1>
+
+            <div class="letter-copy">
+              <p>Lea,</p>
+              <p>I just want to say thank you, for the last time.</p>
+              <p>Ikaw yung naging reason kung bakit sumaya ako nang ganon, kahit sandali lang HAHAHA. But at least, because of you, I got to experience what it feels like to love and be loved again. And for that, I'll always be grateful.</p>
+              <p>This might be my final act of love for you. Rather than choosing to hate you or hold on to any resentment, bakit hindi na lang love yung ibigay ko, diba? I genuinely hope na naging masaya ka rin during the times we spent together, and I hope you never regretted any of it. Because I never did. I never regretted meeting you, getting to know you, and having you as part of my life. If I could turn back time, I'd still choose to go through everything all over again, just to experience once more the happiness I felt whenever we were together.</p>
+              <p>Kung ayaw mo na talaga akong pansinin or reply-an, I'll respect that and do the same. Ayoko na rin na maging dahilan pa ako ng inis or discomfort mo. I don't want to keep bothering you, especially knowing na hindi mo naman gusto yun HAHAHA. This will be my last (super last) na paramdam. After this, you won't hear from me again unless you decide to reach out first.</p>
+              <p>My contact details will remain the same, yung contact number ko, Messenger, and IG. If there's ever a time na kailangan mo ako, just send me a message. I'll always be willing to listen and make time for you.</p>
+              <p>I hope life brings you nothing but great things, Lea. I hope you're doing well, continuing to grow, and finding plenty of reasons to smile every day. Sana matupad mo na rin yung pangarap mong makapag-abroad soon. I genuinely wish you all the best in everything you do. I hope life gives you the happiness and opportunities you deserve.</p>
+              <p>Once again, thank you for the memories. I'll keep every moment, every feeling, every emotion, and every bit of love in this little digital scrapbook. I'll keep them all here, not with sadness or regret, but with gratitude for having experienced something that once made me genuinely happy.</p>
+              <p>Thank you for being part of my story, Lea. I'll always be grateful that our paths crossed. Take care of yourself.</p>
+            </div>
+
+            <p class="handwritten signature">— archived with appreciation. 🌻🌹</p>
+            <p class="letter-end"> · END · </p>
+
+            <!-- Canvas is strictly inside .letter-paper -->
+            <canvas id="scratchCanvas" aria-label="Scratch this covering to reveal the note"></canvas>
+          </div>
+
+          <!-- Instruction stays outside and uncovered -->
+          <div class="scratch-instruction">
+            <span>✎</span> SCRATCH OFF THE STICKER TO READ THE FINAL NOTE <span>✎</span>
+            <small>Use your finger or mouse to wipe away the scratch-off coating.</small>
+          </div>
+
+          <div class="final-actions">
+            <button class="reveal-letter btn-animate" id="revealLetter" type="button">PEEL STICKER</button>
+            <button class="dark-button btn-animate" id="backToStart" type="button">BACK TO THE START ↺</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE NAVIGATION -->
+    <nav class="page-controls" aria-label="Scrapbook page navigation">
+      <button class="nav-page-button btn-animate" id="previousPage" type="button">← PREVIOUS</button>
+      <span class="page-dots" id="pageDots" aria-label="Page progress"></span>
+      <button class="nav-page-button next-button btn-animate" id="nextPage" type="button">NEXT PAGE →</button>
+    </nav>
+
+    <p class="book-footer">A PLACE FOR OUR MEMORIES · LEA · 🌻🌹</p>
+  </main>
+
+  <!-- PHOTO LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close btn-animate" id="lightboxClose" aria-label="Close photo" type="button">×</button>
+    <button class="lightbox-prev btn-animate" id="lightboxPrev" aria-label="Previous photo" type="button">‹</button>
+    <div class="lightbox-content" id="lightboxContent">
+      <img src="" id="lightboxImage" alt="Selected memory">
+      <p id="lightboxCaption"></p>
+    </div>
+    <button class="lightbox-next btn-animate" id="lightboxNext" aria-label="Next photo" type="button">›</button>
+  </div>
+</body>
+</html>
